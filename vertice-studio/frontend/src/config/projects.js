@@ -13,12 +13,13 @@ export const BRAND_CONFIG = {
     "Soluciones digitales completas para comercios que quieren vender más, responder menos mensajes repetidos y tener su inventario en orden.",
   pillars: ["Contratos justos", "Acompañamiento cercano", "Estética a tu medida"],
   contact: {
-    ctaLabel: "Escríbenos al privado para revisar tu local",
-    // Cambia a tu enlace real de WhatsApp (https://wa.me/...) o Instagram DM (https://ig.me/m/...)
+    ctaLabel: "Escríbenos al WhatsApp para revisar tu local",
     primaryUrl:
-      "https://wa.me/584120000000?text=Hola%2C%20vi%20el%20portafolio%20de%20Mejora%20tu%20local%20y%20quiero%20revisar%20mi%20negocio",
-    secondaryHandle: "@vertice_studio",
-    channelNote: "WhatsApp o Instagram DM · Respuesta directa sin compromiso",
+      "https://wa.me/584146484965?text=Hola%2C%20vi%20el%20portafolio%20de%20V%C3%A9rtice%20Studio%20(Mejora%20tu%20local)%20y%20quiero%20revisar%20mi%20negocio",
+    qrUrl: "https://wa.me/qr/CXHJZDJY4WRYL1",
+    whatsappNumber: "+58 414-6484965",
+    secondaryHandle: "+58 414-6484965",
+    channelNote: "WhatsApp directo (+58 414-6484965) · Respuesta sin compromiso",
   },
   onboardingSteps: [
     {
