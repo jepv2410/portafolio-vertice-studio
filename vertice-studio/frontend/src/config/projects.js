@@ -1,5 +1,5 @@
 /**
- * Configuración centralizada de Obsidian (Cuartel General · Mejora tu local).
+ * Configuración centralizada de Vértice Studio (Cuartel General · Mejora tu local).
  * Para conectar cada demo desplegada, reemplaza únicamente el campo `demoUrl`
  * por el enlace público (https://...) correspondiente.
  */

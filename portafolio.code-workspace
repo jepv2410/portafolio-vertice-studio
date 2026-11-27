@@ -1,8 +1,8 @@
 {
   "folders": [
     {
-      "name": "00 · Obsidian (Cuartel General)",
-      "path": "obsidian"
+      "name": "00 · Vértice Studio (Cuartel General)",
+      "path": "vertice-studio"
     },
     {
       "name": "01 · Brasa & Miga",
@@ -26,7 +26,7 @@
     }
   ],
   "settings": {
-    "python.defaultInterpreterPath": "${workspaceFolder:00 · Obsidian (Cuartel General)}\\venv\\Scripts\\python.exe",
+    "python.defaultInterpreterPath": "${workspaceFolder:00 · Vértice Studio (Cuartel General)}\\venv\\Scripts\\python.exe",
     "python.terminal.activateEnvironment": true,
     "editor.formatOnSave": true
   }

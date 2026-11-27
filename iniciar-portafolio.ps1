@@ -7,7 +7,7 @@ $combinedPath = ($machinePath, $userPath, $env:Path) -join ";"
 $env:Path = ($combinedPath -split ";" | Where-Object { $_ -and (Test-Path $_) } | Select-Object -Unique) -join ";"
 
 $root = $PSScriptRoot
-$pythonExe = Join-Path $root "obsidian\venv\Scripts\python.exe"
+$pythonExe = Join-Path $root "vertice-studio\venv\Scripts\python.exe"
 $npmCmd = (Get-Command npm.cmd -ErrorAction Stop).Source
 
 if (-not (Test-Path $pythonExe)) {
@@ -22,11 +22,11 @@ if (-not (Test-Path $logsDir)) {
 $apps = @(
     @{
         Code        = "00"
-        Name        = "Obsidian (Cuartel General)"
-        BackendDir  = Join-Path $root "obsidian"
-        BackendApp  = Join-Path $root "obsidian\backend\app.py"
+        Name        = "Vertice Studio (Cuartel General)"
+        BackendDir  = Join-Path $root "vertice-studio"
+        BackendApp  = Join-Path $root "vertice-studio\backend\app.py"
         BackendPort = 5000
-        FrontendDir = Join-Path $root "obsidian\frontend"
+        FrontendDir = Join-Path $root "vertice-studio\frontend"
         FrontendPort = 5173
     },
     @{

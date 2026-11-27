@@ -3,7 +3,7 @@ FROM python:3.13-slim
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
     PORT=8080 \
-    DATABASE_PATH=/app/data/obsidian.db
+    DATABASE_PATH=/app/data/vertice-studio.db
 
 WORKDIR /app
 

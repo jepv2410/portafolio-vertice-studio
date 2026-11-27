@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { apiUrl } from "../config/api.js";
 
-const FALLBACK_STORAGE_KEY = "obsidian_inquiries_fallback";
+const FALLBACK_STORAGE_KEY = "vertice_studio_inquiries_fallback";
 
 const SECTOR_SUGGESTIONS = [
   "Restaurante & Parrilla",
@@ -20,7 +20,7 @@ const INITIAL_FORM = {
 };
 
 function generateLocalCode() {
-  return `OBS-${Math.floor(1000 + Math.random() * 9000)}`;
+  return `VRT-${Math.floor(1000 + Math.random() * 9000)}`;
 }
 
 function saveFallbackInquiry(entry) {
@@ -193,7 +193,7 @@ export default function InquiryForm({ onCopy, onToast }) {
                 id="inquiry-sector"
                 name="sector"
                 type="text"
-                list="obsidian-sector-options"
+                list="vertice-sector-options"
                 className="inquiry-input"
                 placeholder="Ej. Restaurante, Boutique..."
                 value={form.sector}
@@ -201,7 +201,7 @@ export default function InquiryForm({ onCopy, onToast }) {
                 maxLength={80}
                 required
               />
-              <datalist id="obsidian-sector-options">
+              <datalist id="vertice-sector-options">
                 {SECTOR_SUGGESTIONS.map((option) => (
                   <option key={option} value={option} />
                 ))}
@@ -252,7 +252,7 @@ export default function InquiryForm({ onCopy, onToast }) {
             <button type="submit" className="inquiry-submit-btn" disabled={submitting}>
               {submitting ? "Registrando..." : "Guardar consulta rápida"}
             </button>
-            <span className="inquiry-hint">Genera código OBS-XXXX al instante</span>
+            <span className="inquiry-hint">Genera código VRT-XXXX al instante</span>
           </div>
         </form>
       )}

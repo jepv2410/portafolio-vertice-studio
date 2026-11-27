@@ -85,11 +85,11 @@ export default function App() {
         // Fallback to clipboard copy
       }
     }
-    handleCopy(url, "Enlace del portafolio Obsidian copiado");
+    handleCopy(url, "Enlace del portafolio de Vértice Studio copiado");
   };
 
   return (
-    <div className="obsidian-shell">
+    <div className="vertice-shell">
       <a href="#main-content" className="skip-link visually-hidden">
         Ir al contenido principal
       </a>
@@ -140,7 +140,7 @@ export default function App() {
 
           <div className="hero-content">
             <p className="eyebrow">
-              <span className="eyebrow-badge">OBSIDIAN</span>
+              <span className="eyebrow-badge">VÉRTICE STUDIO</span>
               <span>PORTAFOLIO DE SISTEMAS DIGITALES</span>
             </p>
             <h1 className="hero-title">
@@ -253,7 +253,7 @@ export default function App() {
           </section>
         </main>
 
-        <footer className="obsidian-footer">
+        <footer className="vertice-footer">
           <div className="footer-left">
             <span className="footer-brand">
               {BRAND_CONFIG.initiativeName} · {BRAND_CONFIG.studioName}
@@ -261,7 +261,7 @@ export default function App() {
             <span className="footer-sep" aria-hidden="true">
               /
             </span>
-            <span className="footer-mono">Obsidian Command Hub</span>
+            <span className="footer-mono">Vértice Studio Hub</span>
           </div>
           <div className="footer-right">
             <span className="api-indicator">

@@ -7,7 +7,7 @@ from typing import Any
 
 BASE_DIR = Path(__file__).resolve().parent
 SCHEMA_PATH = BASE_DIR / "schema.sql"
-DEFAULT_DB_PATH = BASE_DIR / "data" / "obsidian.db"
+DEFAULT_DB_PATH = BASE_DIR / "data" / "vertice-studio.db"
 
 SEED_PROJECTS: tuple[dict[str, Any], ...] = (
     {
@@ -111,7 +111,7 @@ SEED_PROJECTS: tuple[dict[str, Any], ...] = (
 def resolve_db_path(db_path: Path | str | None = None) -> Path:
     if db_path is not None:
         return Path(db_path)
-    env_path = os.getenv("DATABASE_PATH") or os.getenv("OBSIDIAN_DB_PATH")
+    env_path = os.getenv("DATABASE_PATH") or os.getenv("VERTICE_DB_PATH") or os.getenv("OBSIDIAN_DB_PATH")
     if env_path:
         return Path(env_path)
     return DEFAULT_DB_PATH
@@ -220,7 +220,7 @@ def create_inquiry(
     conn = get_connection(db_path)
     try:
         for _ in range(10):
-            code = f"OBS-{secrets.randbelow(9000) + 1000}"
+            code = f"VRT-{secrets.randbelow(9000) + 1000}"
             try:
                 cursor = conn.execute(
                     """

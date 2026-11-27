@@ -1,16 +1,16 @@
 services:
   - type: web
-    name: obsidian-api
+    name: vertice-studio-api
     runtime: docker
     plan: free
-    rootDir: obsidian/backend
+    rootDir: vertice-studio/backend
     dockerfilePath: ./Dockerfile
     healthCheckPath: /api/health
     envVars:
       - key: PORT
         value: "10000"
       - key: DATABASE_PATH
-        value: /tmp/obsidian.db
+        value: /tmp/vertice-studio.db
       - key: CORS_ORIGINS
         value: "*"
 

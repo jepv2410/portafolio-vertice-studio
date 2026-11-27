@@ -27,7 +27,7 @@ def create_app(db_path: Path | str | None = None) -> Flask:
 
     @app.get("/api/health")
     def health():
-        return jsonify({"status": "ok", "service": "obsidian-backend"})
+        return jsonify({"status": "ok", "service": "vertice-studio-backend"})
 
     @app.get("/api/projects")
     def get_projects():

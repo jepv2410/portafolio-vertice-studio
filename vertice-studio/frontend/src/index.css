@@ -86,7 +86,7 @@ button {
   font-weight: 600;
 }
 
-.obsidian-shell {
+.vertice-shell {
   position: relative;
   min-block-size: 100dvh;
   overflow-x: clip;
@@ -914,7 +914,7 @@ main {
 }
 
 /* Footer */
-.obsidian-footer {
+.vertice-footer {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
