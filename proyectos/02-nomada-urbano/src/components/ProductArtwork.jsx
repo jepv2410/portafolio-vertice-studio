@@ -39,9 +39,9 @@ export default function ProductArtwork({ artwork, color, sku, edition }) {
           <circle cx="2" cy="2" r="1.2" fill="#09090B" fillOpacity="0.14" />
         </pattern>
         <linearGradient id={`glow-${uid}`} x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stopColor="#ECEAE2" />
-          <stop offset="70%" stopColor="#E2DFD5" />
-          <stop offset="100%" stopColor="#C8E04A" stopOpacity="0.28" />
+          <stop offset="0%" stopColor="#E8EEF7" />
+          <stop offset="68%" stopColor="#DCE6F5" />
+          <stop offset="100%" stopColor="#22D3EE" stopOpacity="0.26" />
         </linearGradient>
       </defs>
 
@@ -51,15 +51,15 @@ export default function ProductArtwork({ artwork, color, sku, edition }) {
       <polygon points="0,235 400,195 400,300 0,300" fill={`url(#dots-${uid})`} />
 
       {/* Diagonal punk-zine tape & Y2K star bursts */}
-      <polygon points="318,0 400,0 400,82" fill="#111114" />
-      <polygon points="334,0 400,0 400,66" fill="#C8E04A" />
+      <polygon points="318,0 400,0 400,82" fill="#0B0E17" />
+      <polygon points="334,0 400,0 400,66" fill="#22D3EE" />
       <path
         d="M362 12 L366 26 L380 30 L366 34 L362 48 L358 34 L344 30 L358 26 Z"
-        fill="#111114"
+        fill="#0B0E17"
       />
       <path
         d="M34 218 L37 228 L47 231 L37 234 L34 244 L31 234 L21 231 L31 228 Z"
-        fill="#E04F5F"
+        fill="#8B5CF6"
       />
 
       {/* Hard brutalist floor shadow */}
@@ -493,12 +493,12 @@ export default function ProductArtwork({ artwork, color, sku, edition }) {
       )}
 
       {/* Bold industrial spec footer inside artboard */}
-      <rect x="76" y="264" width="248" height="24" fill="#111114" />
+      <rect x="76" y="264" width="248" height="24" fill="#0B0E17" />
       <text
         x="200"
         y="280"
         textAnchor="middle"
-        fill="#C8E04A"
+        fill="#22D3EE"
         fontFamily="Space Mono, monospace"
         fontSize="10"
         fontWeight="700"

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect x="2" y="2" width="60" height="60" rx="6" fill="#111114" stroke="#C8E04A" stroke-width="4" />
-  <path d="M32 6 L37 25 L58 32 L37 39 L32 58 L27 39 L6 32 L27 25 Z" fill="#E04F5F" fill-opacity="0.34" />
-  <path d="M14 46 V18 H22 L34 34 V18 H42 V46 H34 L22 30 V46 H14 Z" fill="#C8E04A" stroke="#111114" stroke-width="2" stroke-linejoin="miter" />
-  <path d="M46 18 H53 V38 C53 43 49.5 46 44 46 H43 V39 H45.5 C46 39 46 38.5 46 37.5 V18 Z" fill="#ECEAE2" />
-  <polygon points="50,10 52,14 56,16 52,18 50,22 48,18 44,16 48,14" fill="#E04F5F" />
+  <rect x="2" y="2" width="60" height="60" rx="6" fill="#0B0E17" stroke="#22D3EE" stroke-width="4" />
+  <path d="M32 6 L37 25 L58 32 L37 39 L32 58 L27 39 L6 32 L27 25 Z" fill="#8B5CF6" fill-opacity="0.42" />
+  <path d="M14 46 V18 H22 L34 34 V18 H42 V46 H34 L22 30 V46 H14 Z" fill="#22D3EE" stroke="#0B0E17" stroke-width="2" stroke-linejoin="miter" />
+  <path d="M46 18 H53 V38 C53 43 49.5 46 44 46 H43 V39 H45.5 C46 39 46 38.5 46 37.5 V18 Z" fill="#E8EEF7" />
+  <polygon points="50,10 52,14 56,16 52,18 50,22 48,18 44,16 48,14" fill="#10B981" />
 </svg>
