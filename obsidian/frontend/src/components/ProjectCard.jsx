@@ -21,10 +21,10 @@ export default function ProjectCard({ project, onOpenPlaceholder }) {
         </div>
         <span
           className={`deploy-pill ${isExternal ? "is-live" : "is-local"}`}
-          aria-label={isExternal ? "Demo desplegada en línea" : "Demo lista en local"}
+          aria-label={isExternal ? "Demo desplegada en línea" : "Demo disponible"}
         >
           <span className="deploy-dot" aria-hidden="true" />
-          {isExternal ? "Live" : "Local / Config"}
+          {isExternal ? "En línea" : "En preparación"}
         </span>
       </div>
 
