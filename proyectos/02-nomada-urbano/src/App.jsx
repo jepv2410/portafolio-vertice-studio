@@ -437,15 +437,40 @@ export default function App() {
 
   return (
     <div className="app-shell">
+      <div className="hazard-marquee" aria-hidden="true">
+        <div className="hazard-marquee-track">
+          <span>DROP 04 EN VIVO // STOCK REAL POR TALLA</span>
+          <span>✦</span>
+          <span>SIN PREGUNTAR POR DM</span>
+          <span>✦</span>
+          <span>CHACAO CCS // PICKUP &amp; DELIVERY EXPRESS</span>
+          <span>✦</span>
+          <span>EDICIONES LIMITADAS // NO RESTOCK</span>
+          <span>✦</span>
+          <span>DROP 04 EN VIVO // STOCK REAL POR TALLA</span>
+          <span>✦</span>
+          <span>SIN PREGUNTAR POR DM</span>
+          <span>✦</span>
+          <span>CHACAO CCS // PICKUP &amp; DELIVERY EXPRESS</span>
+          <span>✦</span>
+          <span>EDICIONES LIMITADAS // NO RESTOCK</span>
+          <span>✦</span>
+        </div>
+      </div>
+
       <header className="site-header">
         <div className="container header-inner">
           <a href="#catalogo" className="brand" aria-label="Nómada Urbano inicio">
             <span className="brand-mark" aria-hidden="true">
-              NU
+              <svg viewBox="0 0 64 64" fill="none" className="brand-mark-svg">
+                <path d="M32 4 L37 24 L60 32 L37 40 L32 60 L27 40 L4 32 L27 24 Z" fill="#FF1E6E" fillOpacity="0.45" />
+                <path d="M13 47 V17 H22 L35 34 V17 H43 V47 H34 L21 30 V47 H13 Z" fill="#CCFF00" />
+                <polygon points="51,9 53,14 58,16 53,18 51,23 49,18 44,16 49,14" fill="#F5F5F0" />
+              </svg>
             </span>
             <span className="brand-text">
-              <span className="brand-name">Nómada Urbano</span>
-              <span className="brand-sub">Streetwear · Gorras · Calzado</span>
+              <span className="brand-name">NÓMADA URBANO</span>
+              <span className="brand-sub">Y2K STREETWEAR // CCS·04</span>
             </span>
           </a>
 
@@ -457,7 +482,7 @@ export default function App() {
             >
               <SlidersHorizontal size={14} aria-hidden="true" />
               <span>
-                Vista Dueño<span className="owner-trigger-extra"> (Stock)</span>
+                VISTA DUEÑO<span className="owner-trigger-extra"> [STOCK]</span>
               </span>
               {metrics.lowStockVariants > 0 && (
                 <span
@@ -475,7 +500,7 @@ export default function App() {
               aria-label={`Abrir bolsa, ${totalBagItems} artículos`}
             >
               <ShoppingBag size={16} aria-hidden="true" />
-              <span>Bolsa</span>
+              <span>BOLSA</span>
               <span className="bag-count">{totalBagItems}</span>
             </button>
           </div>
@@ -483,45 +508,74 @@ export default function App() {
       </header>
 
       <section className="hero-section" aria-labelledby="hero-heading">
+        <div className="hero-star-burst" aria-hidden="true">
+          <svg viewBox="0 0 120 120" fill="none">
+            <path
+              d="M60 2 L68 46 L118 60 L68 74 L60 118 L52 74 L2 60 L52 46 Z"
+              fill="#CCFF00"
+              fillOpacity="0.16"
+              stroke="#CCFF00"
+              strokeWidth="2"
+            />
+          </svg>
+        </div>
+
         <div className="container hero-grid">
-          <div>
-            <p className="hero-eyebrow">
-              <span className="live-pulse" aria-hidden="true" />
-              Inventario real en tienda · Chacao
+          <div className="hero-poster">
+            <div className="hero-sticker-row">
+              <span className="sticker-tag sticker-tag--volt">
+                <span className="live-pulse" aria-hidden="true" />
+                DROP 04 // CHACAO LIVE
+              </span>
+              <span className="sticker-tag sticker-tag--pink">RAW STOCK ENGINE</span>
               {apiStatus === 'offline' && (
                 <span
                   className="db-demo-badge"
                   title="Usando inventario local en el navegador; todos los flujos están activos"
                 >
-                  Modo demo (sin servidor)
+                  OFFLINE CACHE
                 </span>
               )}
-            </p>
+            </div>
+
             <h1 id="hero-heading" className="hero-title">
-              Streetwear esencial con stock real por talla.
+              <span className="hero-title-main">STREETWEAR</span>
+              <span className="hero-title-accent">SIN FILTRO.</span>
+              <span className="hero-title-outline">STOCK REAL POR TALLA.</span>
             </h1>
+
             <p className="hero-copy">
-              Sin preguntar &ldquo;¿queda en M?&rdquo; por chat. Filtra por categoría o talla, revisa disponibilidad al instante y cierra tu pedido en 3 pasos ordenados.
+              Cero mensajes de &ldquo;¿queda en M?&rdquo;. Filtra tu talla al instante, mira cuántas piezas quedan de verdad y cierra tu orden en 3 pasos antes de que vuele el drop.
             </p>
           </div>
 
-          <div className="hero-metrics" aria-label="Resumen de inventario en vivo">
-            <div className="metric-item">
-              <span className="metric-value">{metrics.activeCatalogCount}</span>
-              <span className="metric-label">Referencias activas</span>
+          <aside className="hero-zine-panel" aria-label="Resumen de inventario en vivo">
+            <div className="zine-panel-bar">
+              <span>SYS://INVENTARIO_EN_VIVO</span>
+              <span className="zine-panel-code">#NU-2026</span>
             </div>
-            <div className="metric-item">
-              <span className="metric-value">{metrics.availableUnits}</span>
-              <span className="metric-label">Unidades disponibles</span>
+            <div className="hero-metrics">
+              <div className="metric-item metric-item--volt">
+                <span className="metric-value">{metrics.activeCatalogCount}</span>
+                <span className="metric-label">PIEZAS ACTIVAS</span>
+              </div>
+              <div className="metric-item metric-item--white">
+                <span className="metric-value">{metrics.availableUnits}</span>
+                <span className="metric-label">UNIDADES REALES</span>
+              </div>
+              <div className="metric-item metric-item--pink">
+                <span className="metric-value">{metrics.lowStockVariants}</span>
+                <span className="metric-label">ÚLTIMAS EN DROP</span>
+              </div>
             </div>
-            <div className="metric-item">
-              <span className="metric-value metric-value--alert">
-                {metrics.lowStockVariants}
-              </span>
-              <span className="metric-label">Últimas unidades</span>
+            <div className="zine-barcode" aria-hidden="true">
+              <span className="barcode-bars" />
+              <span className="barcode-label">02-NOMADA // ZERO-RESTOCK</span>
             </div>
-          </div>
+          </aside>
         </div>
+
+        <div className="checker-strip" aria-hidden="true" />
       </section>
 
       <section className="filters-section" aria-label="Filtros del catálogo">

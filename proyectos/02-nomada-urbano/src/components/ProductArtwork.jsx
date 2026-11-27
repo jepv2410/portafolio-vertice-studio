@@ -18,37 +18,59 @@ export default function ProductArtwork({ artwork, color, sku, edition }) {
       <defs>
         <pattern
           id={`grid-${uid}`}
-          width="20"
-          height="20"
+          width="18"
+          height="18"
           patternUnits="userSpaceOnUse"
         >
           <path
-            d="M 20 0 L 0 0 0 20"
+            d="M 18 0 L 0 0 0 18"
             fill="none"
-            stroke="#111111"
-            strokeOpacity="0.045"
-            strokeWidth="1"
+            stroke="#09090B"
+            strokeOpacity="0.14"
+            strokeWidth="1.2"
           />
         </pattern>
-        <radialGradient id={`glow-${uid}`} cx="50%" cy="55%" r="55%">
-          <stop offset="0%" stopColor="#FFFFFF" stopOpacity="0.85" />
-          <stop offset="100%" stopColor="#EBE7DE" stopOpacity="0.3" />
-        </radialGradient>
+        <pattern
+          id={`dots-${uid}`}
+          width="10"
+          height="10"
+          patternUnits="userSpaceOnUse"
+        >
+          <circle cx="2" cy="2" r="1.2" fill="#09090B" fillOpacity="0.14" />
+        </pattern>
+        <linearGradient id={`glow-${uid}`} x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stopColor="#F5F5F0" />
+          <stop offset="68%" stopColor="#E9E9E2" />
+          <stop offset="100%" stopColor="#D6FF4D" stopOpacity="0.45" />
+        </linearGradient>
       </defs>
 
-      {/* Editorial studio backdrop */}
-      <rect width="400" height="300" fill="#F2EFE8" />
+      {/* Neo-brutalist Y2K zine backdrop */}
       <rect width="400" height="300" fill={`url(#glow-${uid})`} />
       <rect width="400" height="300" fill={`url(#grid-${uid})`} />
+      <polygon points="0,235 400,195 400,300 0,300" fill={`url(#dots-${uid})`} />
 
-      {/* Floor shadow */}
-      <ellipse cx="200" cy="242" rx="108" ry="14" fill="#111111" fillOpacity="0.09" />
+      {/* Diagonal punk-zine tape & Y2K star bursts */}
+      <polygon points="318,0 400,0 400,82" fill="#09090B" />
+      <polygon points="334,0 400,0 400,66" fill="#CCFF00" />
+      <path
+        d="M362 12 L366 26 L380 30 L366 34 L362 48 L358 34 L344 30 L358 26 Z"
+        fill="#09090B"
+      />
+      <path
+        d="M34 218 L37 228 L47 231 L37 234 L34 244 L31 234 L21 231 L31 228 Z"
+        fill="#FF1E6E"
+      />
 
-      {/* Subtle registration marks */}
-      <g stroke="#111111" strokeOpacity="0.2" strokeWidth="1">
-        <line x1="20" y1="276" x2="34" y2="276" />
-        <line x1="27" y1="269" x2="27" y2="283" />
-        <line x1="366" y1="276" x2="380" y2="276" />
+      {/* Hard brutalist floor shadow */}
+      <ellipse cx="204" cy="244" rx="116" ry="15" fill="#09090B" fillOpacity="0.22" />
+
+      {/* Crosshair registration marks */}
+      <g stroke="#09090B" strokeOpacity="0.55" strokeWidth="1.8">
+        <line x1="16" y1="268" x2="34" y2="268" />
+        <line x1="25" y1="259" x2="25" y2="277" />
+        <line x1="366" y1="268" x2="384" y2="268" />
+        <line x1="375" y1="259" x2="375" y2="277" />
       </g>
 
       {/* Product silhouettes */}
@@ -470,17 +492,17 @@ export default function ProductArtwork({ artwork, color, sku, edition }) {
         </g>
       )}
 
-      {/* Subtle spec footer inside artboard */}
+      {/* Bold industrial spec footer inside artboard */}
+      <rect x="76" y="264" width="248" height="24" fill="#09090B" />
       <text
         x="200"
         y="280"
         textAnchor="middle"
-        fill="#111111"
-        fillOpacity="0.45"
-        fontFamily="Space Grotesk, sans-serif"
-        fontSize="9"
-        fontWeight="600"
-        letterSpacing="1.5"
+        fill="#CCFF00"
+        fontFamily="Space Mono, monospace"
+        fontSize="10"
+        fontWeight="700"
+        letterSpacing="1.8"
       >
         {edition}
       </text>
