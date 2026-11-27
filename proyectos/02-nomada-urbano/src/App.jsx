@@ -463,9 +463,9 @@ export default function App() {
           <a href="#catalogo" className="brand" aria-label="Nómada Urbano inicio">
             <span className="brand-mark" aria-hidden="true">
               <svg viewBox="0 0 64 64" fill="none" className="brand-mark-svg">
-                <path d="M32 4 L37 24 L60 32 L37 40 L32 60 L27 40 L4 32 L27 24 Z" fill="#FF1E6E" fillOpacity="0.45" />
-                <path d="M13 47 V17 H22 L35 34 V17 H43 V47 H34 L21 30 V47 H13 Z" fill="#CCFF00" />
-                <polygon points="51,9 53,14 58,16 53,18 51,23 49,18 44,16 49,14" fill="#F5F5F0" />
+                <path d="M32 4 L37 24 L60 32 L37 40 L32 60 L27 40 L4 32 L27 24 Z" fill="#E04F5F" fillOpacity="0.45" />
+                <path d="M13 47 V17 H22 L35 34 V17 H43 V47 H34 L21 30 V47 H13 Z" fill="#C8E04A" />
+                <polygon points="51,9 53,14 58,16 53,18 51,23 49,18 44,16 49,14" fill="#ECEAE2" />
               </svg>
             </span>
             <span className="brand-text">
@@ -512,9 +512,9 @@ export default function App() {
           <svg viewBox="0 0 120 120" fill="none">
             <path
               d="M60 2 L68 46 L118 60 L68 74 L60 118 L52 74 L2 60 L52 46 Z"
-              fill="#CCFF00"
-              fillOpacity="0.16"
-              stroke="#CCFF00"
+              fill="#C8E04A"
+              fillOpacity="0.12"
+              stroke="#C8E04A"
               strokeWidth="2"
             />
           </svg>
