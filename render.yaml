@@ -1,0 +1,90 @@
+services:
+  - type: web
+    name: obsidian-api
+    runtime: docker
+    plan: free
+    rootDir: obsidian/backend
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: PORT
+        value: "10000"
+      - key: DATABASE_PATH
+        value: /tmp/obsidian.db
+      - key: CORS_ORIGINS
+        value: "*"
+
+  - type: web
+    name: brasa-y-miga-api
+    runtime: docker
+    plan: free
+    rootDir: proyectos/01-brasa-y-miga/backend
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: PORT
+        value: "10000"
+      - key: DATABASE_PATH
+        value: /tmp/brasa.db
+      - key: CORS_ORIGINS
+        value: "*"
+
+  - type: web
+    name: nomada-urbano-api
+    runtime: docker
+    plan: free
+    rootDir: proyectos/02-nomada-urbano/backend
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: PORT
+        value: "10000"
+      - key: DATABASE_PATH
+        value: /tmp/nomada.db
+      - key: CORS_ORIGINS
+        value: "*"
+
+  - type: web
+    name: bodegon-central-api
+    runtime: docker
+    plan: free
+    rootDir: proyectos/03-bodegon-central/backend
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: PORT
+        value: "10000"
+      - key: DATABASE_PATH
+        value: /tmp/bodegon.db
+      - key: CORS_ORIGINS
+        value: "*"
+
+  - type: web
+    name: atelier-corte-api
+    runtime: docker
+    plan: free
+    rootDir: proyectos/04-atelier-corte-y-barba/backend
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: PORT
+        value: "10000"
+      - key: DATABASE_PATH
+        value: /tmp/atelier.db
+      - key: CORS_ORIGINS
+        value: "*"
+
+  - type: web
+    name: dulce-horno-api
+    runtime: docker
+    plan: free
+    rootDir: proyectos/05-dulce-horno/backend
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: PORT
+        value: "10000"
+      - key: DATABASE_PATH
+        value: /tmp/dulce.db
+      - key: CORS_ORIGINS
+        value: "*"
