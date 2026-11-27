@@ -1,0 +1,18 @@
+# Dependencies & builds
+node_modules/
+dist/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Python & SQLite data
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+backend/data/*.db*
+
+# QA artifacts
+.qa-screenshots/

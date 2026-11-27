@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+__pycache__/
+*.py[cod]
+backend/data/*.db*
+.qa-screenshots/
+.DS_Store
+Thumbs.db

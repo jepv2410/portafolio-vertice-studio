@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Backend: Debug Flask",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}\\backend\\app.py",
+      "console": "integratedTerminal",
+      "envFile": "${workspaceFolder}\\.env",
+      "justMyCode": true
+    },
+    {
+      "name": "Backend: Debug Pytest",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "args": ["backend/tests"],
+      "console": "integratedTerminal",
+      "justMyCode": true
+    }
+  ]
+}

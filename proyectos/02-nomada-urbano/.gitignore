@@ -1,0 +1,24 @@
+# Dependencies & build
+node_modules/
+dist/
+
+# Environment
+.env
+.env.local
+.env.*.local
+backend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# SQLite runtime databases & QA screenshots
+backend/data/*.db*
+.qa-screenshots/
+
+# OS / Editor
+.DS_Store
+Thumbs.db

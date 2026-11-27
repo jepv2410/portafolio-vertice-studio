@@ -1,0 +1,33 @@
+{
+  "folders": [
+    {
+      "name": "00 · Obsidian (Cuartel General)",
+      "path": "obsidian"
+    },
+    {
+      "name": "01 · Brasa & Miga",
+      "path": "proyectos/01-brasa-y-miga"
+    },
+    {
+      "name": "02 · Nómada Urbano",
+      "path": "proyectos/02-nomada-urbano"
+    },
+    {
+      "name": "03 · Bodegón Central",
+      "path": "proyectos/03-bodegon-central"
+    },
+    {
+      "name": "04 · Atelier Corte & Barba",
+      "path": "proyectos/04-atelier-corte-y-barba"
+    },
+    {
+      "name": "05 · Dulce Horno",
+      "path": "proyectos/05-dulce-horno"
+    }
+  ],
+  "settings": {
+    "python.defaultInterpreterPath": "${workspaceFolder:00 · Obsidian (Cuartel General)}\\venv\\Scripts\\python.exe",
+    "python.terminal.activateEnvironment": true,
+    "editor.formatOnSave": true
+  }
+}
