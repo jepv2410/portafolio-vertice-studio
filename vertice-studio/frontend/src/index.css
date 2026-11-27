@@ -122,10 +122,16 @@ button {
 .command-container {
   position: relative;
   z-index: 1;
+  width: 100%;
   max-inline-size: 1120px;
   margin-inline: auto;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: clamp(1.75rem, 3.5vw, 2.75rem);
+}
+
+.command-container > * {
+  min-inline-size: 0;
 }
 
 /* Header */
@@ -1130,6 +1136,57 @@ dialog::backdrop {
   font-family: var(--font-mono);
   font-size: 0.78rem;
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+}
+
+/* Mobile Responsive */
+@media (max-width: 640px) {
+  .vertice-shell {
+    padding-block: 1rem 2rem;
+    padding-inline: 0.85rem;
+  }
+
+  .identity-header,
+  .cta-section {
+    padding: 1.1rem;
+  }
+
+  .top-bar {
+    gap: 0.75rem;
+  }
+
+  .top-bar-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .status-pill,
+  .share-btn {
+    font-size: 0.7rem;
+    padding: 0.38rem 0.7rem;
+  }
+
+  .btn-hero {
+    width: 100%;
+    justify-content: center;
+    white-space: normal;
+    text-align: center;
+    padding: 0.85rem 1.1rem;
+    font-size: 0.9rem;
+  }
+
+  .btn-ghost {
+    width: 100%;
+    text-align: center;
+  }
+
+  .inquiry-submit-btn {
+    width: 100%;
+  }
+
+  .toast-region {
+    inset-inline: 0.85rem;
+    inset-block-end: 0.85rem;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
