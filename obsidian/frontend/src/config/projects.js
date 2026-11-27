@@ -6,8 +6,8 @@
 
 export const BRAND_CONFIG = {
   initiativeName: "Mejora tu local",
-  studioName: "Antigravity Studio",
-  studioHandle: "@antigravity_studio",
+  studioName: "Vértice Studio",
+  studioHandle: "@vertice_studio",
   statusLabel: "Disponible para nuevos locales",
   subtitle:
     "Soluciones digitales completas para comercios que quieren vender más, responder menos mensajes repetidos y tener su inventario en orden.",
@@ -17,7 +17,7 @@ export const BRAND_CONFIG = {
     // Cambia a tu enlace real de WhatsApp (https://wa.me/...) o Instagram DM (https://ig.me/m/...)
     primaryUrl:
       "https://wa.me/584120000000?text=Hola%2C%20vi%20el%20portafolio%20de%20Mejora%20tu%20local%20y%20quiero%20revisar%20mi%20negocio",
-    secondaryHandle: "@antigravity_studio",
+    secondaryHandle: "@vertice_studio",
     channelNote: "WhatsApp o Instagram DM · Respuesta directa sin compromiso",
   },
   onboardingSteps: [

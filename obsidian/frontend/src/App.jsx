@@ -102,7 +102,24 @@ export default function App() {
           <div className="top-bar">
             <div className="brand-lockup">
               <span className="brand-monogram" aria-hidden="true">
-                OB
+                <svg viewBox="0 0 64 64" fill="none" className="brand-logo-svg">
+                  <defs>
+                    <linearGradient id="hdr-prism" x1="14" y1="8" x2="50" y2="56" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stopColor="#38bdf8" />
+                      <stop offset="55%" stopColor="#6366f1" />
+                      <stop offset="100%" stopColor="#a855f7" />
+                    </linearGradient>
+                    <linearGradient id="hdr-facet" x1="32" y1="8" x2="50" y2="34" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stopColor="#e0f2fe" stopOpacity="0.95" />
+                      <stop offset="100%" stopColor="#38bdf8" stopOpacity="0.18" />
+                    </linearGradient>
+                  </defs>
+                  <polygon points="32,7 53,27 32,57 11,27" fill="url(#hdr-prism)" />
+                  <polygon points="32,7 53,27 32,33" fill="url(#hdr-facet)" />
+                  <polygon points="32,7 11,27 32,33" fill="#0b0f17" fillOpacity="0.24" />
+                  <polygon points="32,33 53,27 32,57" fill="#0b0f17" fillOpacity="0.34" />
+                  <circle cx="32" cy="33" r="2.4" fill="#f8fafc" />
+                </svg>
               </span>
               <div>
                 <span className="brand-studio">{BRAND_CONFIG.studioName}</span>
@@ -122,8 +139,14 @@ export default function App() {
           </div>
 
           <div className="hero-content">
-            <p className="eyebrow">OBSIDIAN // CUARTEL GENERAL DE PORTAFOLIO</p>
-            <h1 className="hero-title">{BRAND_CONFIG.initiativeName}</h1>
+            <p className="eyebrow">
+              <span className="eyebrow-badge">OBSIDIAN</span>
+              <span>PORTAFOLIO DE SISTEMAS DIGITALES</span>
+            </p>
+            <h1 className="hero-title">
+              <span className="hero-title-gradient">{BRAND_CONFIG.initiativeName}</span>
+              <span className="hero-title-sub">con sistemas listos para vender.</span>
+            </h1>
             <p className="hero-subtitle">{BRAND_CONFIG.subtitle}</p>
 
             <ul className="pillars-list" aria-label="Pilares de trabajo">
