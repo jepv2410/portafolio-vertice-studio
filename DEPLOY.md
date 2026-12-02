@@ -10,7 +10,7 @@ Repositorio GitHub: `https://github.com/jepv2410/portafolio-vertice-studio`
 
 | # | Proyecto | Carpeta | Frontend en vivo (Cloudflare) | API (Render) |
 |---|---|---|---|---|
-| 00 | **Vértice Studio (Hub)** | `vertice-studio/frontend` | https://vertice-studio-portafolio.verticestudio-ca.workers.dev | https://obsidian-api-gb17.onrender.com |
+| 00 | **Vértice Studio (Hub)** | `vertice-studio/frontend` | https://portafolio.verticestudio-ca.workers.dev | https://obsidian-api-gb17.onrender.com |
 | 01 | **Brasa & Miga** | `proyectos/01-brasa-y-miga` | https://brasa-y-miga-demo.verticestudio-ca.workers.dev | https://brasa-y-miga-api.onrender.com |
 | 02 | **Nómada Urbano** | `proyectos/02-nomada-urbano` | https://nomada-urbano-demo.verticestudio-ca.workers.dev | https://nomada-urbano-api.onrender.com |
 | 03 | **Bodegón Central** | `proyectos/03-bodegon-central` | https://bodegon-central-demo.verticestudio-ca.workers.dev | https://bodegon-central-api.onrender.com |
