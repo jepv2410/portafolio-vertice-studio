@@ -4,11 +4,11 @@
 
 [build.environment]
   VITE_API_URL = "https://obsidian-api-gb17.onrender.com"
-  VITE_DEMO_URL_01 = "https://brasa-y-miga-demo.netlify.app"
-  VITE_DEMO_URL_02 = "https://nomada-urbano-demo.netlify.app"
-  VITE_DEMO_URL_03 = "https://bodegon-central-demo.netlify.app"
-  VITE_DEMO_URL_04 = "https://atelier-corte-y-barba-demo.netlify.app"
-  VITE_DEMO_URL_05 = "https://dulce-horno-demo.netlify.app"
+  VITE_DEMO_URL_01 = "https://brasa-y-miga-demo.verticestudio-ca.workers.dev"
+  VITE_DEMO_URL_02 = "https://nomada-urbano-demo.verticestudio-ca.workers.dev"
+  VITE_DEMO_URL_03 = "https://bodegon-central-demo.verticestudio-ca.workers.dev"
+  VITE_DEMO_URL_04 = "https://atelier-corte-y-barba-demo.verticestudio-ca.workers.dev"
+  VITE_DEMO_URL_05 = "https://dulce-horno-demo.verticestudio-ca.workers.dev"
 
 [[redirects]]
   from = "/*"

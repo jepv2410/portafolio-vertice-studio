@@ -60,7 +60,7 @@ export const PORTFOLIO_PROJECTS = [
       "Elimina preguntas repetidas de ingredientes y precios con modificadores de plato y orden lista para WhatsApp o caja.",
     tags: ["Menú QR", "Modificadores", "Pedido WhatsApp", "Mobile-First"],
     accent: "#E85D2A",
-    demoUrl: import.meta.env.VITE_DEMO_URL_01 || "https://brasa-y-miga-demo.netlify.app",
+    demoUrl: import.meta.env.VITE_DEMO_URL_01 || "https://brasa-y-miga-demo.verticestudio-ca.workers.dev",
     folderName: "01-brasa-y-miga",
   },
   {
@@ -74,7 +74,7 @@ export const PORTFOLIO_PROJECTS = [
       "Evita vender tallas agotadas: descuenta stock al instante en cada compra y ofrece panel de control para el dueño.",
     tags: ["Stock en vivo", "Variantes", "Checkout 3 pasos", "Vista Dueño"],
     accent: "#D97706",
-    demoUrl: import.meta.env.VITE_DEMO_URL_02 || "https://nomada-urbano-demo.netlify.app",
+    demoUrl: import.meta.env.VITE_DEMO_URL_02 || "https://nomada-urbano-demo.verticestudio-ca.workers.dev",
     folderName: "02-nomada-urbano",
   },
   {
@@ -88,7 +88,7 @@ export const PORTFOLIO_PROJECTS = [
       "Acelera compras cotidianas con controles (- 1 +) en grilla, barra de delivery gratis, cálculo de vuelto y recompra en 1 clic.",
     tags: ["Autocompletado", "Grilla exprés", "Cálculo de vuelto", "Recompra 1 clic"],
     accent: "#10B981",
-    demoUrl: import.meta.env.VITE_DEMO_URL_03 || "https://bodegon-central-demo.netlify.app",
+    demoUrl: import.meta.env.VITE_DEMO_URL_03 || "https://bodegon-central-demo.verticestudio-ca.workers.dev",
     folderName: "03-bodegon-central",
   },
   {
@@ -102,7 +102,7 @@ export const PORTFOLIO_PROJECTS = [
       "Muestra tarifas y duración real, bloquea horarios ocupados, emite Pase de Cita y sincroniza la agenda del dueño.",
     tags: ["Precios claros", "Bloques horarios", "Pase de Cita", "Agenda Dueño"],
     accent: "#C59B5F",
-    demoUrl: import.meta.env.VITE_DEMO_URL_04 || "https://atelier-corte-y-barba-demo.netlify.app",
+    demoUrl: import.meta.env.VITE_DEMO_URL_04 || "https://atelier-corte-y-barba-demo.verticestudio-ca.workers.dev",
     folderName: "04-atelier-corte-y-barba",
   },
   {
@@ -116,7 +116,7 @@ export const PORTFOLIO_PROJECTS = [
       "Convierte 20 mensajes en un cotizador visual paso a paso con reserva del 50%, código de orden y tracker en vivo.",
     tags: ["Configurador", "Precio en vivo", "Abono 50%", "Tracking de orden"],
     accent: "#C96A5B",
-    demoUrl: import.meta.env.VITE_DEMO_URL_05 || "https://dulce-horno-demo.netlify.app",
+    demoUrl: import.meta.env.VITE_DEMO_URL_05 || "https://dulce-horno-demo.verticestudio-ca.workers.dev",
     folderName: "05-dulce-horno",
   },
 ];
