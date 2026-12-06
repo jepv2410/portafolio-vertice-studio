@@ -53,7 +53,7 @@ export const PORTFOLIO_PROJECTS = [
     number: "01",
     id: "tuabasto",
     name: "TuAbasto",
-    sector: "Producto Propio · PWA Multi-Bodega",
+    sector: "PWA Multi-Bodega",
     categories: ["ecommerce", "pagos"],
     headline: "Plataforma PWA para bodegas y abastos de Venezuela con Pago Móvil a tasa BCV.",
     problem:
