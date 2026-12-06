@@ -7,7 +7,7 @@
 export const BRAND_CONFIG = {
   initiativeName: "Mejora tu local",
   studioName: "Vértice Studio",
-  studioHandle: "@vertice_studio",
+  studioHandle: "@vertice_studiox",
   statusLabel: "Disponible para nuevos locales",
   subtitle:
     "Soluciones digitales completas para comercios que quieren vender más, responder menos mensajes repetidos y tener su inventario en orden.",
@@ -51,6 +51,21 @@ export const PORTFOLIO_FILTERS = [
 export const PORTFOLIO_PROJECTS = [
   {
     number: "01",
+    id: "tuabasto",
+    name: "TuAbasto",
+    sector: "Producto Propio · PWA Multi-Bodega",
+    categories: ["ecommerce", "pagos"],
+    headline: "Plataforma PWA para bodegas y abastos de Venezuela con Pago Móvil a tasa BCV.",
+    problem:
+      "Conecta vecinos con su bodega cercana por QR: catálogo de 600 productos oficiales, precios en USD/Bs. exactos, Pago Móvil o efectivo, comandera en vivo y retiro sin cola.",
+    tags: ["PWA en producción", "600 productos VE", "Tasa BCV", "Pago Móvil + QR"],
+    accent: "#15803D",
+    demoUrl: "https://tuabasto.verticestudio-ca.workers.dev/",
+    ctaLabel: "Abrir TuAbasto",
+    folderName: "tuabasto",
+  },
+  {
+    number: "02",
     id: "brasa-y-miga",
     name: "Brasa & Miga",
     sector: "Restaurante & Parrilla",
@@ -64,7 +79,7 @@ export const PORTFOLIO_PROJECTS = [
     folderName: "01-brasa-y-miga",
   },
   {
-    number: "02",
+    number: "03",
     id: "nomada-urbano",
     name: "Nómada Urbano",
     sector: "Moda & Calzado",
@@ -78,7 +93,7 @@ export const PORTFOLIO_PROJECTS = [
     folderName: "02-nomada-urbano",
   },
   {
-    number: "03",
+    number: "04",
     id: "bodegon-central",
     name: "Bodegón Central",
     sector: "Minimarket Local",
@@ -92,7 +107,7 @@ export const PORTFOLIO_PROJECTS = [
     folderName: "03-bodegon-central",
   },
   {
-    number: "04",
+    number: "05",
     id: "atelier-corte",
     name: "Atelier Corte & Barba",
     sector: "Barbería & Servicios",
@@ -106,7 +121,7 @@ export const PORTFOLIO_PROJECTS = [
     folderName: "04-atelier-corte-y-barba",
   },
   {
-    number: "05",
+    number: "06",
     id: "dulce-horno",
     name: "Dulce Horno",
     sector: "Pastelería Artesanal",

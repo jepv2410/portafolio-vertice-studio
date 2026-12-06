@@ -31,10 +31,20 @@ export default function App() {
             .then((res) => (res.ok ? res.json() : null))
             .then((payload) => {
               if (payload && Array.isArray(payload.projects) && payload.projects.length > 0) {
+                const remoteById = Object.fromEntries(
+                  payload.projects.map((item) => [item.id, item])
+                );
                 setProjects(
-                  payload.projects.map((item) =>
-                    ENV_DEMO_URLS[item.id] ? { ...item, demoUrl: ENV_DEMO_URLS[item.id] } : item
-                  )
+                  PORTFOLIO_PROJECTS.map((localItem) => {
+                    const remote = remoteById[localItem.id];
+                    if (!remote) return localItem;
+                    return {
+                      ...remote,
+                      number: localItem.number,
+                      demoUrl: ENV_DEMO_URLS[localItem.id] || remote.demoUrl || localItem.demoUrl,
+                      ctaLabel: localItem.ctaLabel,
+                    };
+                  })
                 );
               }
             })
@@ -166,7 +176,7 @@ export default function App() {
           <section className="portfolio-section" aria-labelledby="solutions-heading">
             <div className="section-head">
               <div>
-                <p className="section-kicker">05 DEMOS INDEPENDIENTES</p>
+                <p className="section-kicker">06 PROYECTOS Y DEMOS EN VIVO</p>
                 <h2 id="solutions-heading" className="section-title">
                   Soluciones por rubro local
                 </h2>

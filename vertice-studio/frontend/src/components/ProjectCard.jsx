@@ -51,9 +51,9 @@ export default function ProjectCard({ project, onOpenPlaceholder }) {
           rel={isExternal ? "noopener noreferrer" : undefined}
           onClick={handleClick}
           className="demo-link"
-          aria-label={`Abrir demo de ${project.name}`}
+          aria-label={project.ctaLabel ? `${project.ctaLabel} (${project.name})` : `Abrir demo de ${project.name}`}
         >
-          <span>Abrir demo</span>
+          <span>{project.ctaLabel || "Abrir demo"}</span>
           <span className="demo-arrow" aria-hidden="true">
             →
           </span>
